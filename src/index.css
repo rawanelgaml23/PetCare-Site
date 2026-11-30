@@ -1,0 +1,7 @@
+/* Single entry point for all styles (imported once in main.jsx). */
+@import './styles/base.css';
+@import './styles/layout.css';
+@import './styles/home.css';
+@import './styles/food.css';
+@import './styles/cart.css';
+@import './styles/pages.css';
